@@ -14,6 +14,6 @@ I'm a Computer Science student fascinated by the intersection of **technology, p
 * 🧠 **Research:** NLP research exploring social media and eating-disorder recovery, alongside projects at the intersection of technology and mental health
 * 🤖 **AI/ML:** LLM APIs, RAG, MCP, neural networks, NLP, BERT, prompt engineering, and model evaluation
 
-Outside of code, I'm interested in **meditation, fitness, and the popular culture surrounding protein consumption**. I also enjoy taking long walks, exploring unfamiliar places, and learning from my surroundings. More broadly, I'm a passionate and eager student **trying to try everything** — always looking for new technologies, ideas, and problems to dive into.
+Outside of code, I'm interested in **meditation and fitness.**. I also enjoy taking long walks, exploring unfamiliar places, and learning from my surroundings. More broadly, I'm a passionate and eager student **trying to try everything** — always looking for new technologies, ideas, and problems to dive into.
 
 
